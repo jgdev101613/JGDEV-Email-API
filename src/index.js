@@ -2,7 +2,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 
-import keepAliveCron from "./cron.js";
+// import keepAliveCron from "./cron.js";
 
 dotenv.config();
 
@@ -107,5 +107,5 @@ app.post("/api/contact", async (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server running on PORT:${PORT}`);
 
-  keepAliveCron.start();
+  // keepAliveCron.start();
 });
